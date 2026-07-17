@@ -1,0 +1,22 @@
+# Data Engineering & Manipulation
+pandas
+numpy
+scipy
+
+# Machine Learning & Actuarial Modeling
+scikit-learn
+xgboost
+statsmodels
+
+# Database Integration (To showcase your SQL skills)
+SQLAlchemy
+pymysql 
+
+# Visualization (For EDA and Model Validation)
+matplotlib
+seaborn
+
+# Development & Environment
+ipykernel
+jupyter
+python-dotenv
