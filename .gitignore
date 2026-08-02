@@ -1,2 +1,10 @@
 .env
 .venv/
+# Ignore generated reports
+reports/
+
+# Ignore the virtual environment
+.venv/
+
+# Ignore Python cache
+__pycache__/
